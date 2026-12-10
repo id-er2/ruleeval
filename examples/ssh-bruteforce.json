@@ -1,0 +1,8 @@
+{
+  "id": "ssh-bruteforce",
+  "title": "Possible SSH brute force",
+  "severity": "high",
+  "description": "Many failed SSH logins from one address.",
+  "match": [{"op": "contains", "value": "Failed password"}],
+  "threshold": {"count": 5, "extract": "from (\\S+)"}
+}

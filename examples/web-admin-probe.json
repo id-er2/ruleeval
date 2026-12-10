@@ -1,0 +1,6 @@
+{
+  "id": "web-admin-probe",
+  "title": "Admin path requested",
+  "severity": "medium",
+  "match": [{"field": "path", "op": "regex", "value": "^/(admin|wp-admin|phpmyadmin)"}]
+}
