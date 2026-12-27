@@ -9,6 +9,9 @@ and runs with nothing but Python.
 
 ## Use
 
+> **Windows:** type `python` where these examples say `python3`. The Python
+> installer puts `python` and `py` on PATH, not `python3`.
+
 ```console
 $ python3 ruleeval.py --rules examples/ --log /var/log/auth.log
 [HIGH] Possible SSH brute force (ssh-bruteforce) - 41 matching entries
